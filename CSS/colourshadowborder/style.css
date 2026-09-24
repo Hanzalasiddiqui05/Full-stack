@@ -1,0 +1,41 @@
+body{
+    background-color: bisque;
+}
+
+.main{
+    background-color: aquamarine;
+    color:blueviolet;
+}
+
+#card{
+    background-color: cornsilk;
+    width: 500px;
+    height: 300px;
+}
+
+h3{
+    color: rgb(red green blue / alpha);
+}
+
+#card p{
+    background-color: blue;
+    color: red;
+    border: 10px solid green; 
+    border: 5px dotted blue;
+    border: 5px groove grey;
+    height: 230px;
+    overflow: auto;
+
+}
+
+#clickbtn{
+    background-color: #c0f7c3;
+    border-color: #01ff0d;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 3px;
+    box-shadow: 1px 1px 5px 1px grey;
+
+}
+
+clickbtn

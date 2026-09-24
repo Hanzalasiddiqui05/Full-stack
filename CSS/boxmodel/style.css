@@ -1,0 +1,28 @@
+#a{
+    width: 500px;
+    border: 1px solid #000 ;
+}
+
+#h{
+    width: 100vw;
+    border: 1px solid #000 ;
+}
+
+.d{
+    text-align: center;
+    border-color: aqua;
+    border-radius: 20px;
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: 5px solid #cf5fe8 ;
+    margin: 20px ;
+    padding: 30px;
+}
+
+span{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: 1px solid #000;
+}
